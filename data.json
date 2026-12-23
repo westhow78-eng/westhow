@@ -8,14 +8,14 @@
     "enterSub": "CLICK CHECK MEMBER",
     "searchPlaceholder": "SEARCH MEMBER",
     "footer": "Website WESTHOW.GANG",
-    "splash": false,
+    "splash": true,
     "snow": "high",
     "bannerDim": 55,
     "videoOnMobile": true,
     "url": ""
   },
-  "banner": "",
-  "bannerType": "",
+  "banner": "assets/banner-my0fjnba.webp",
+  "bannerType": "image",
   "preview": {
     "image": "assets/preview-mxy3manq.jpg",
     "title": "WESTHOW.GANG",
