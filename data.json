@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "site": {
+    "name": "WESTHOW",
+    "tagline": "MEMBER LASTNAME ALL WESTHOW",
+    "topRight": "FO KING",
+    "enterTitle": "MEMBER ENTER",
+    "enterSub": "CLICK CHECK MEMBER",
+    "searchPlaceholder": "SEARCH MEMBER",
+    "footer": "Website WESTHOW.GANG",
+    "splash": false,
+    "snow": "high",
+    "bannerDim": 55,
+    "videoOnMobile": true,
+    "url": ""
+  },
+  "banner": "",
+  "bannerType": "",
+  "preview": {
+    "image": "assets/preview-mxy3manq.jpg",
+    "title": "WESTHOW.GANG",
+    "description": "WESTHOW.GANG OF FAMILY/Official Member List",
+    "favicon": "",
+    "imageW": 1200,
+    "imageH": 800
+  },
+  "music": {
+    "source": "youtube",
+    "youtube": "https://youtu.be/5EpyN_6dqyk?si=GHF-Ag4Ki8Gp8GHy",
+    "mp3": "",
+    "start": 97,
+    "volume": 44,
+    "title": "The Weeknd, Playboi Carti - Timeless (Official Video)",
+    "artist": "Westhow.GANG",
+    "cover": ""
+  },
+  "roles": [
+    {
+      "id": "founder",
+      "label": "FOUNDERS",
+      "badge": "FOUNDER",
+      "color": "red",
+      "crown": true
+    },
+    {
+      "id": "leader",
+      "label": "LEADERS",
+      "badge": "LEADER",
+      "color": "blue",
+      "crown": true
+    },
+    {
+      "id": "member",
+      "label": "MEMBERS",
+      "badge": "MEMBER",
+      "color": "white",
+      "crown": true
+    }
+  ],
+  "members": [
+    {
+      "id": "demo-f1",
+      "name": "Sky Westhow",
+      "role": "founder",
+      "avatar": "assets/avatars/demo-f1-mxxg9hvh.webp",
+      "instagram": "guskyzn_"
+    },
+    {
+      "id": "mmxxg8lfzimpt",
+      "name": "Nano Westhow",
+      "role": "founder",
+      "avatar": "assets/avatars/mmxxg8lfzimpt-mxy3btaa.jpg",
+      "instagram": "instagram.com"
+    },
+    {
+      "id": "demo-m1",
+      "name": "4behigh Westhow",
+      "role": "member",
+      "avatar": "assets/avatars/demo-m1-mxxg357q.webp",
+      "instagram": "mimi.vx107"
+    },
+    {
+      "id": "demo-f2",
+      "name": "Ohm Westhow",
+      "role": "founder",
+      "avatar": "",
+      "instagram": "instagram.com"
+    },
+    {
+      "id": "mmxxifb8cnlnc",
+      "name": "Diamond Westhow",
+      "role": "leader",
+      "avatar": "assets/avatars/mmxxifb8cnlnc-mxy3jyhx.jpg",
+      "instagram": "instagram.com"
+    },
+    {
+      "id": "mmxxjz3anwfxp",
+      "name": "Teacup pig Westhow",
+      "role": "member",
+      "avatar": "assets/avatars/mmxxjz3anwfxp-mxxk189z.webp",
+      "instagram": "axrk_17"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>WESTHOW.GANG | หลังบ้าน</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230b0b0e'/%3E%3Cpath fill='%23e9e9ee' d='M4 8l4 3.500L12 5l4 6.500L20 8l-1.600 9H5.600zM5.800 18.600h12.400V20H5.800z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"></div>
+
+<div id="gate" class="gate"></div>
+
+<div id="app" class="app" hidden>
+  <header class="bar">
+    <div class="bar-in">
+      <div class="brand"><span class="ic" data-ic="crown"></span><b>WESTHOW.GANG</b><em>ADMIN</em></div>
+      <div class="bar-r">
+        <span id="chip" class="chip">บันทึกแล้ว</span>
+        <button id="btnPreview" class="btn ghost" type="button"><span class="ic" data-ic="eye"></span><span class="bt">ดูตัวอย่าง</span></button>
+        <button id="btnSave" class="btn primary" type="button"><span class="ic" data-ic="cloud"></span><span class="bt">บันทึกขึ้นเว็บ</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="tabs" class="tabs" aria-label="เมนู"></nav>
+    <main id="panel" class="panel"></main>
+  </div>
+</div>
+
+<div id="pv" class="pv" hidden>
+  <div class="pv-bar">
+    <div class="seg" id="pvView">
+      <button type="button" data-v="list" class="on">หน้ารายชื่อ</button>
+      <button type="button" data-v="splash">หน้า Enter</button>
+    </div>
+    <div class="seg" id="pvDev">
+      <button type="button" data-d="pc" class="on"><span class="ic" data-ic="monitor"></span>คอม</button>
+      <button type="button" data-d="phone"><span class="ic" data-ic="phone"></span>มือถือ</button>
+    </div>
+    <button id="pvClose" class="btn ghost" type="button"><span class="ic" data-ic="x"></span>ปิด</button>
+  </div>
+  <div class="pv-stage" id="pvStage"><iframe id="pvFrame" title="ตัวอย่างเว็บหลัก"></iframe></div>
+</div>
+
+<div id="modal" class="modal" hidden></div>
+<div id="toasts" class="toasts"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
